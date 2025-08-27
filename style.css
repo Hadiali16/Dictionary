@@ -1,0 +1,49 @@
+body {
+    background-color:antiquewhite;
+    font-family:Comic Sans MS;
+
+  font-family: 'Comic Neue', sans-serif;
+
+}
+
+h2 {
+    text-align:center;
+    margin:30px;
+}
+
+img {
+    border:none;
+    border-radius:12px;
+}
+
+input {
+    width:400px;
+    height:auto;
+    border-radius:25px;
+    border:2px solid black;
+    font-size:25px;
+    padding:10px;
+}
+
+p {
+    font-size:20px;
+}
+
+.div {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+}
+
+@media (max-width:480px) {
+    
+input {
+    width:300px;
+    height:auto;
+    border-radius:25px;
+    border:2px solid black;
+    font-size:25px;
+    padding:10px;
+}
+}
